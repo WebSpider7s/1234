@@ -1,6 +1,7 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Route, Switch, Router as WouterRouter } from 'wouter';
 import NotFound from '@/pages/not-found';
+import { AnimatedBackground } from './components/AnimatedBackground';
 import { Hero } from './components/sections/Hero';
 import { Statement } from './components/sections/Statement';
 import { ScrollSequence } from './components/sections/ScrollSequence';
@@ -14,6 +15,9 @@ const queryClient = new QueryClient();
 function Home() {
   return (
     <main className="w-full bg-black text-white selection:bg-primary selection:text-white">
+      {/* Animated background with red smoke and lightning */}
+      <AnimatedBackground />
+
       {/* Pinned Logo (Header) */}
       <header className="fixed top-0 left-0 w-full p-8 md:p-12 z-50 pointer-events-none">
         <img src="/assets/logo.png" alt="VoltStrike" className="h-8 md:h-12 w-auto pointer-events-auto" />
